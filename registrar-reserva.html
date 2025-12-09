@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Registrar Reserva</title>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+
+<body>
+
+<header>
+    <h1>Registrar Reserva</h1>
+    <nav>
+        <a href="registrar-imovel.html">Imóveis</a> |
+        <a href="registrar-reserva.html">Reservas</a> |
+        <a href="reservas.html">Lista de Reservas</a> |
+        <a href="index.html">Sair</a>
+    </nav>
+</header>
+
+<main>
+    <section class="box">
+        <h2>Nova Reserva</h2>
+        <form id="formReserva">
+            <select id="selectImovel" required></select>
+            <input type="text" id="cliente" placeholder="Cliente" required>
+            <input type="date" id="dataEntrada" required>
+            <input type="date" id="dataSaida" required>
+            <button type="submit">Registrar</button>
+        </form>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bem-vindo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Bem-vindo ao Sistema de Reservas</h1>
+    <p>Faça login para continuar</p>
+</header>
+
+<main>
+    <section class="box">
+        <h2>Login</h2>
+        <form id="formLogin">
+            <input type="text" id="usuario" placeholder="Usuário" required>
+            <input type="password" id="senha" placeholder="Senha" required>
+            <button type="submit">Entrar</button>
+        </form>
+    </section>
+</main>
+
+<script>
+document.getElementById("formLogin").addEventListener("submit", function(e){
+    e.preventDefault();
+    window.location.href = "registrar-imovel.html";
+});
+</script>
+
+</body>
+</html>
